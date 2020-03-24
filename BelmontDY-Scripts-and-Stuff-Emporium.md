@@ -1,0 +1,1 @@
+Feel free to take any thing, just leave me credit somewhere in your script. If you have suggestions I'd love to hear them.
