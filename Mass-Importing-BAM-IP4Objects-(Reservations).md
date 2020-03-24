@@ -13,12 +13,12 @@ Couple of things that I find that are poorly documented is What exactly the type
 
 I struggled writing a Secure Authentication function but this is what I came up with. Little clunky but works...so...
 
-`$credential = Get-Credential
+`$credential = Get-Credential`
 
-$p1 = New-WebServiceProxy -Uri $ProteusAPIURL
+`$p1 = New-WebServiceProxy -Uri $ProteusAPIURL`
 
-$p1.CookieContainer = New-Object System.Net.CookieContainer
+`$p1.CookieContainer = New-Object System.Net.CookieContainer`
 
-$p1.login($credential.UserName, ($credential.GetNetworkCredential()).Password)
+`$p1.login($credential.UserName, ($credential.GetNetworkCredential()).Password)`
 
-$network = $p1.searchByObjectTypes("$Subnet", "IP4Network", 0, 999)`
+`$network = $p1.searchByObjectTypes("$Subnet", "IP4Network", 0, 999)`
