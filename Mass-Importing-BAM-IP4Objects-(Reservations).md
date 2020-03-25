@@ -42,10 +42,10 @@ type       : **IP4Network**
 Returning the next available IP is simple.
 
 To Return the next Available IP:
-$p1.getNextIP4Address("$($network.id)",$network.properties)
+`$p1.getNextIP4Address("$($network.id)",$network.properties)`
 
 To Return the next Available IP after the Offset:
-return $p1.getNextIP4Address("$($network.id)","|offset=$Offset")
+`return $p1.getNextIP4Address("$($network.id)","|offset=$Offset")`
 
 Assigning the IP will take a little work on your part. This will be your configuration ID.
 Edit lines 117 and 118 of the script.
